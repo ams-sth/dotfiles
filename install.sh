@@ -7,6 +7,8 @@ echo "Setting up dotfiles..."
 mkdir -p ~/.local/bin
 cp bin/cpp-new ~/.local/bin/
 chmod +x ~/.local/bin/cpp-new
+cp bin/tag_projects.sh ~/.local/bin/
+chmod +x ~/.local/bin/tag_projects.sh
 
 echo "Done!"
 
